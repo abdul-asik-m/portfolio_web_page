@@ -1,0 +1,87 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 217, 0);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+.hero-content {
+    padding-left: 40px;
+    height: 92vh;
+    background-color: aqua;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.dashboard {
+    background-color: rgb(255, 0, 0);
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.dashboard-content {
+    display: flex;
+    flex-direction: column;
+    background-color: aquamarine;
+}
+
+.content {
+    height: 30vh;
+    width: 40vw;
+    background-color: rgb(109, 180, 15);
+    overflow: hidden
+}
+
+.content h4 {
+    font-size: 20px;
+}
+
+.content p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    background-color: aqua;
+    padding: 15%;
+}
+
+.techstacks h2{
+    padding-left: 40px;
+}
+
+table {
+    background-color: rgb(255, 255, 255);
+    justify-self: center;
+    background-color: black;
+}
+table th {
+    border: 2px solid gold;
+    height: 8vh;
+    width: 25vw;
+}
+.projects{
+    padding-left: 40px;
+}
+.projectdetails{
+    padding-left: 60px;
+}
